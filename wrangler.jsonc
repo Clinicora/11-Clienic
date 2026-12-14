@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "eleven-dental-clinic",
+  "name": "11-clienic",
   "compatibility_date": "2026-12-08",
   "observability": {
     "enabled": true
