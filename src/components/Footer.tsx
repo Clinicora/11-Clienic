@@ -1,9 +1,9 @@
 import { Link } from "@tanstack/react-router";
-import { Clock, MapPin, Phone } from "lucide-react";
+import { Clock, MapPin } from "lucide-react";
 import { clinic } from "../content/clinic";
 import { ui } from "../content/ui";
 import { useLanguage, useTr } from "../i18n/useLanguage";
-import { CLINIC_PHONE_TEL, whatsappUrl } from "../i18n/types";
+import { whatsappUrl } from "../i18n/types";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { Logo } from "./Logo";
 import { FacebookIcon, InstagramIcon, WhatsAppIcon } from "./icons";
