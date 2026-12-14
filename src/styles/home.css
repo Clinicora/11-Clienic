@@ -2051,6 +2051,7 @@
 @media (max-width: 760px) {
   .hero { padding-block: 30px 54px; }
   .hero__inner { gap: 34px; }
+  .hero__media { display: none; }
   .hero__title { font-size: clamp(2.35rem, 9vw, 3.45rem); }
   .hero__media { width: calc(100% - 12px); max-width: 520px; }
   .hero .arch-frame--hero { aspect-ratio: 1.18 / 1; }
