@@ -8,6 +8,7 @@
     "build": "tsc -b && vp build",
     "lint": "vp lint",
     "preview": "vp preview",
+    "deploy": "bunx wrangler deploy",
     "typecheck": "tsc -b"
   },
   "dependencies": {
